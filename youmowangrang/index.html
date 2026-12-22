@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优模网_优质模具供应商对接平台_模具加工与注塑成型资源</title>
+<meta name="description" content="优模网是专注模具行业的资源对接平台，汇聚优质注塑模具、冲压模具供应商，提供选型指南、工艺解析、询价匹配与行业资讯服务。">
+<meta name="keywords" content="优模网,模具供应商,注塑模具,冲压模具,模具加工">
+<meta name="author" content="优模网">
+<meta property="og:title" content="优模网_优质模具供应商对接平台">
+<meta property="og:description" content="汇聚注塑模具、冲压模具优质供应商，提供选型指南、工艺解析与询价匹配服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.youmo.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "优模网",
+      "url": "https://www.youmo.example/",
+      "description": "专注模具行业的供应商对接与工艺资源平台",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "优模网",
+      "url": "https://www.youmo.example/",
+      "description": "优模网汇聚注塑模具、冲压模具供应商，提供选型、询价与工艺解析服务。"
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1d4e89;
+    --brand-dark:#123257;
+    --brand-light:#3f7cc4;
+    --accent:#e2862a;
+    --accent-soft:#fdf1e2;
+    --ink:#1f2733;
+    --ink-soft:#4a5666;
+    --line:#dde4ee;
+    --bg:#f5f8fc;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(29,78,137,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+  }
+  button{font-family:inherit;cursor:pointer;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+
+  /* Header */
+  header.site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.6rem;
+    font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--brand-dark);
+  }
+  .logo-mark{
+    width:2.3rem;height:2.3rem;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--brand-light));
+    display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  }
+  nav.main-nav ul{
+    display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;
+  }
+  nav.main-nav a{
+    color:var(--ink-soft);font-weight:600;font-size:.95rem;
+    padding:.35rem .2rem;border-bottom:2px solid transparent;transition:.25s;
+  }
+  nav.main-nav a:hover,nav.main-nav a.active{
+    color:var(--brand);border-bottom-color:var(--accent);
+  }
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);
+    border-radius:10px;padding:.4rem .7rem;font-size:1.2rem;color:var(--brand-dark);
+  }
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(circle at 85% 15%,rgba(226,134,42,.18),transparent 45%),
+      linear-gradient(160deg,#123257 0%,#1d4e89 55%,#2f6cab 100%);
+    color:#eef4fb;
+    padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.2rem,6vw,4.6rem);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;bottom:-12vw;
+    width:36vw;height:36vw;border-radius:50%;
+    border:2px dashed rgba(255,255,255,.18);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+    position:relative;z-index:1;
+  }
+  .eyebrow{
+    display:inline-block;background:rgba(255,255,255,.14);
+    border:1px solid rgba(255,255,255,.28);
+    padding:.25rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;
+  }
+  .hero h1{
+    font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.28;margin:1rem 0 .9rem;
+    letter-spacing:.01em;
+  }
+  .hero h1 em{color:#ffc37e;font-style:normal;}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#cfe0f2;margin:0 0 1.8rem;max-width:46ch;}
+  .hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;}
+  .hero-stats div{min-width:110px;}
+  .hero-stats strong{display:block;font-size:1.6rem;color:#fff;}
+  .hero-stats span{font-size:.85rem;color:#a9c2dd;}
+  .hero-card{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+    border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+  }
+  .hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-card figcaption{font-size:.85rem;color:#c7d8ea;margin-top:.6rem;}
+
+  /* Section basics */
+  section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+  .sec-head{max-width:720px;margin-bottom:2rem;}
+  .sec-head h2{
+    font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.4;margin:.2rem 0 .6rem;color:var(--brand-dark);
+  }
+  .sec-head p{margin:0;color:var(--ink-soft);}
+  .tag-pill{
+    display:inline-block;font-size:.78rem;letter-spacing:.12em;
+    color:var(--accent);font-weight:700;text-transform:uppercase;
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d6ec;}
+
+  /* Services grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+  .svc-icon{
+    width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+    background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:1.05rem;
+    margin-bottom:.8rem;
+  }
+  .card h3{margin:.2rem 0 .5rem;font-size:1.12rem;color:var(--brand-dark);}
+  .card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+
+  /* Supplier filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem;}
+  .filter-bar input[type=search],
+  .filter-bar select{
+    padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+    font-size:.92rem;background:#fff;color:var(--ink);min-width:170px;
+  }
+  .chip-row{display:flex;gap:.5rem;flex-wrap:wrap;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.35rem .95rem;font-size:.86rem;color:var(--ink-soft);transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .sup-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .sup-card{position:relative;overflow:hidden;}
+  .sup-card .thumb{
+    border-radius:10px;overflow:hidden;margin-bottom:.9rem;background:#e8eef7;
+  }
+  .sup-card .thumb img{width:100%;height:170px;object-fit:cover;}
+  .sup-card h3{font-size:1.05rem;}
+  .meta-line{font-size:.85rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap;margin:.3rem 0 .7rem;}
+  .meta-line span{background:var(--bg);border-radius:6px;padding:.1rem .5rem;}
+  .card-actions{display:flex;gap:.6rem;align-items:center;margin-top:1rem;flex-wrap:wrap;}
+  .btn{
+    border:1px solid var(--brand);background:var(--brand);color:#fff;
+    border-radius:10px;padding:.45rem .95rem;font-size:.88rem;font-weight:600;transition:.22s;
+  }
+  .btn:hover{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff;}
+  .btn-ghost{background:#fff;color:var(--brand);}
+  .btn-ghost:hover{background:var(--brand-light);border-color:var(--brand-light);color:#fff;}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.35rem .85rem;font-size:.85rem;color:var(--ink-soft);display:inline-flex;gap:.4rem;align-items:center;
+  }
+  .like-btn.liked{background:#fdeceb;border-color:#f0a6a0;color:#c0392b;}
+  .fav-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.35rem .85rem;font-size:.85rem;color:var(--ink-soft);
+  }
+  .fav-btn.saved{background:#fff6e8;border-color:#e8b46a;color:#b96a10;}
+  .empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;}
+
+  /* Process timeline */
+  .process{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;}
+  .step{
+    position:relative;padding:1.3rem 1.2rem;border-radius:var(--radius);
+    background:var(--bg);border:1px solid var(--line);
+  }
+  .step::before{
+    counter-increment:s;content:"0" counter(s);
+    font-size:1.6rem;font-weight:800;color:var(--brand-light);opacity:.65;display:block;margin-bottom:.3rem;
+  }
+  .step h3{font-size:1.02rem;margin:.1rem 0 .5rem;color:var(--brand-dark);}
+  .step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* Articles */
+  .art-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .art-card{display:flex;flex-direction:column;}
+  .art-card .tagline{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:.08em;}
+  .art-card h3{font-size:1.05rem;margin:.35rem 0 .5rem;line-height:1.5;}
+  .art-card p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+  .art-more{
+    margin-top:.6rem;font-size:.9rem;font-weight:600;color:var(--brand);
+    background:none;border:none;padding:0;text-align:left;
+  }
+  .art-more:hover{color:var(--accent);}
+  .art-body{
+    margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);
+    font-size:.9rem;color:var(--ink-soft);display:none;
+  }
+  .art-body.open{display:block;animation:fadeIn .3s ease;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(-4px);}to{opacity:1;transform:none;}}
+
+  /* About / stats band */
+  .band{
+    background:linear-gradient(135deg,#123257,#1d4e89);color:#e8f0f9;border-radius:20px;
+    padding:clamp(2rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  }
+  .band h2{color:#fff;font-size:clamp(1.35rem,2.5vw,1.9rem);margin:.3rem 0 .8rem;line-height:1.4;}
+  .band p{color:#c3d6ea;margin:0 0 .8rem;}
+  .band-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+  .band-stats div{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+    border-radius:12px;padding:1rem;text-align:center;
+  }
+  .band-stats strong{display:block;font-size:1.5rem;color:#ffc37e;}
+  .band-stats span{font-size:.85rem;color:#b6cbe2;}
+
+  /* FAQ */
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+    font-size:1rem;font-weight:600;color:var(--brand-dark);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q .sign{color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .25s;}
+  .faq-item.open .sign{transform:rotate(45deg);}
+  .faq-a{
+    padding:0 1.2rem 0;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;
+    color:var(--ink-soft);font-size:.94rem;
+  }
+  .faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem;}
+
+  /* CTA */
+  .cta{
+    background:var(--accent-soft);border:1px solid #f2d7b4;border-radius:20px;
+    padding:clamp(1.8rem,4vw,2.8rem);display:flex;gap:1.5rem;align-items:center;
+    justify-content:space-between;flex-wrap:wrap;
+  }
+  .cta h2{margin:.2rem 0 .5rem;color:var(--brand-dark);font-size:clamp(1.3rem,2.4vw,1.75rem);}
+  .cta p{margin:0;color:var(--ink-soft);max-width:52ch;}
+  .cta .btn{padding:.7rem 1.4rem;font-size:.98rem;}
+
+  /* Footer */
+  footer.site-foot{
+    background:#0f2540;color:#adc2d8;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:1rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+  .foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+  .foot-grid ul{list-style:none;padding:0;margin:0;}
+  .foot-grid li{margin-bottom:.45rem;font-size:.9rem;}
+  .foot-grid a{color:#adc2d8;}
+  .foot-grid a:hover{color:#ffc37e;}
+  .foot-brand p{font-size:.9rem;max-width:38ch;color:#96aec7;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fa6bf;
+  }
+
+  /* Toast & back to top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.15rem;z-index:100;
+    opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand-dark);}
+
+  /* Reveal animation */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:none;}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1;transform:none;transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .grid-3,.sup-grid,.art-list{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .band{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem 0;
+    }
+    nav.main-nav.open{display:block;animation:fadeIn .22s ease;}
+    nav.main-nav ul{flex-direction:column;gap:0;padding:0 1.1rem;}
+    nav.main-nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line);}
+    .head-inner{position:relative;}
+    .grid-3,.grid-2,.sup-grid,.art-list,.steps{grid-template-columns:1fr;}
+    .hero-stats{gap:1.2rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .cta{flex-direction:column;align-items:flex-start;}
+    .band-stats{grid-template-columns:1fr 1fr;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="优模网首页">
+      <span class="logo-mark" aria-hidden="true">优</span>优模网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#suppliers">供应商库</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#insights">工艺解析</a></li>
+        <li><a href="#about">关于优模网</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">模具行业 · 资源对接平台</span>
+        <h1>优模网，让<em>优质模具供应商</em>与需求方更快遇见</h1>
+        <p class="lead">从注塑模具到冲压模具，优模网以真实工厂信息、可核验的加工能力与透明的报价逻辑，帮助采购、产品工程师和创业团队在模具选型阶段少走弯路。</p>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>入驻模具企业</span></div>
+          <div><strong>18</strong><span>主要制造城市覆盖</span></div>
+          <div><strong>96%</strong><span>询价响应率</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80" alt="优模网展示的模具加工车间设备与精密钢模加工场景" loading="lazy" width="900" height="675">
+        <figcaption>优模网持续收录具备数控加工、模具设计与试模能力的工厂实景资料。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-pill">Services</span>
+        <h2>优模网为模具采购全链路提供什么</h2>
+        <p>模具采购的难点往往不在价格，而在信息不对称。优模网围绕选型、比价、验厂、试模与量产五个环节，把分散的信息整理成可比较、可追溯的资源。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="svc-icon" aria-hidden="true">选</div>
+          <h3>模具选型与方案评估</h3>
+          <p>根据产品结构、材料特性和预计产量，梳理注塑模具的分型面、浇口形式与模穴数策略，输出可供对比的工艺建议，避免因前期方案不足导致后期改模。</p>
+        </article>
+        <article class="card reveal">
+          <div class="svc-icon" aria-hidden="true">供</div>
+          <h3>供应商精准匹配</h3>
+          <p>优模网按模具类型、吨位区间、加工设备、认证资质与所在地域建立标签体系，需求方提交图纸要点后即可获得一批能力匹配的模具供应商名单。</p>
+        </article>
+        <article class="card reveal">
+          <div class="svc-icon" aria-hidden="true">价</div>
+          <h3>报价结构与成本拆解</h3>
+          <p>将模具报价拆分为钢材、模架、标准件、加工工时与调试费用，帮助采购判断报价是否合理，也便于在多家供应商之间做同口径横向比较。</p>
+        </article>
+        <article class="card reveal">
+          <div class="svc-icon" aria-hidden="true">验</div>
+          <h3>验厂要点与风险提示</h3>
+          <p>整理加工设备清单、检测手段、模具寿命记录与过往项目案例等核验维度，让初次接触模具外协的团队也能按条目完成现场评估。</p>
+        </article>
+        <article class="card reveal">
+          <div class="svc-icon" aria-hidden="true">试</div>
+          <h3>试模与首件确认支持</h3>
+          <p>归纳 T0 到 T3 各阶段常见的尺寸偏差、飞边、缩痕与顶白问题，给出对应的调整方向，缩短试模往复次数与量产导入周期。</p>
+        </article>
+        <article class="card reveal">
+          <div class="svc-icon" aria-hidden="true">维</div>
+          <h3>模具保养与备件管理</h3>
+          <p>面向已进入量产阶段的采购方，提供模次记录、日常保养清单与易损件备件建议，降低非计划停线概率，延长模具的有效使用周期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="suppliers" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-pill">Supplier Directory</span>
+        <h2>优模网模具供应商库</h2>
+        <p>以下为优模网收录的部分模具加工企业，可按模具类型与地区筛选。每家企业的能力标签均来自公开信息与平台核验记录。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索供应商</label>
+        <input type="search" id="searchInput" placeholder="搜索模具类型、城市或工艺关键词" aria-label="搜索模具供应商">
+        <div class="chip-row" id="chipRow" role="group" aria-label="按模具类型筛选">
+          <button class="chip active" data-type="all">全部</button>
+          <button class="chip" data-type="注塑模具">注塑模具</button>
+          <button class="chip" data-type="冲压模具">冲压模具</button>
+          <button class="chip" data-type="压铸模具">压铸模具</button>
+          <button class="chip" data-type="精密模具">精密模具</button>
+        </div>
+      </div>
+
+      <div class="sup-grid" id="supGrid">
+        <article class="card sup-card reveal" data-type="注塑模具" data-key="宁波 注塑 家电 双色 精密">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=700&q=80" alt="宁波注塑模具厂的双色注塑模具生产现场" loading="lazy" width="700" height="460"></div>
+          <h3>宁波恒模精密</h3>
+          <div class="meta-line"><span>注塑模具</span><span>浙江宁波</span><span>160T–650T</span></div>
+          <p>专注家电外壳与汽车内饰件模具，具备双色注塑与气体辅助成型经验，配备三坐标检测与模流分析能力。</p>
+          <div class="card-actions">
+            <button class="btn btn-ghost like-btn" type="button" data-base="46">👍 <span>46</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card sup-card reveal" data-type="冲压模具" data-key="苏州 冲压 级进 五金 连续">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=700&q=80" alt="苏州冲压模具厂的级进冲压模具与五金件加工产线" loading="lazy" width="700" height="460"></div>
+          <h3>苏州锐冲模具</h3>
+          <div class="meta-line"><span>冲压模具</span><span>江苏苏州</span><span>级进模</span></div>
+          <p>主营精密级进冲压模具与五金结构件模具，擅长薄板连续冲裁，模具寿命记录与送料速度匹配度较高。</p>
+          <div class="card-actions">
+            <button class="btn btn-ghost like-btn" type="button" data-base="38">👍 <span>38</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card sup-card reveal" data-type="压铸模具" data-key="东莞 压铸 铝合金 散热 壳体">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?auto=format&fit=crop&w=700&q=80" alt="东莞压铸模具厂铝合金压铸模具试模作业画面" loading="lazy" width="700" height="460"></div>
+          <h3>东莞金铸模具</h3>
+          <div class="meta-line"><span>压铸模具</span><span>广东东莞</span><span>铝合金</span></div>
+          <p>以铝合金压铸模具为主，覆盖散热壳体、通讯腔体与结构支架，具备热平衡分析与批量试模交付经验。</p>
+          <div class="card-actions">
+            <button class="btn btn-ghost like-btn" type="button" data-base="52">👍 <span>52</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card sup-card reveal" data-type="精密模具" data-key="深圳 精密 医疗 连接器 微注塑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=80" alt="深圳精密模具企业的微注塑连接器模具加工与检测" loading="lazy" width="700" height="460"></div>
+          <h3>深圳微精模具</h3>
+          <div class="meta-line"><span>精密模具</span><span>广东深圳</span><span>微米级</span></div>
+          <p>面向连接器、医疗耗材与精密齿轮，强调型腔一致性与尺寸稳定性，配备慢走丝与镜面放电设备。</p>
+          <div class="card-actions">
+            <button class="btn btn-ghost like-btn" type="button" data-base="61">👍 <span>61</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card sup-card reveal" data-type="注塑模具" data-key="台州 注塑 日用品 薄壁 快模">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1590959651373-a3db0f38a961?auto=format&fit=crop&w=700&q=80" alt="台州注塑模具厂薄壁日用品注塑模具生产设备" loading="lazy" width="700" height="460"></div>
+          <h3>台州快模工坊</h3>
+          <div class="meta-line"><span>注塑模具</span><span>浙江台州</span><span>薄壁成型</span></div>
+          <p>擅长薄壁日用品与包装件注塑模具，交期控制较稳，适合小批量多批次的产品迭代节奏。</p>
+          <div class="card-actions">
+            <button class="btn btn-ghost like-btn" type="button" data-base="29">👍 <span>29</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card sup-card reveal" data-type="冲压模具" data-key="青岛 冲压 汽车 覆盖件 钣金">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=700&q=80" alt="青岛冲压模具厂汽车钣金冲压模具与压机车间" loading="lazy" width="700" height="460"></div>
+          <h3>青岛鸿钣模具</h3>
+          <div class="meta-line"><span>冲压模具</span><span>山东青岛</span><span>钣金结构</span></div>
+          <p>提供汽车钣金与结构件冲压模具的开发服务，模具结构设计重视修边余量与回弹补偿。</p>
+          <div class="card-actions">
+            <button class="btn btn-ghost like-btn" type="button" data-base="34">👍 <span>34</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none;">没有找到匹配的模具供应商，试试更换关键词或切换模具类型。</p>
+    </div>
+  </section>
+
+  <section id="process" class="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-pill">Workflow</span>
+        <h2>在优模网对接模具供应商的四个步骤</h2>
+        <p>优模网把模具外协中容易忽略的环节显性化，让每一次询价都有清晰的输入与可预期的输出。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>提交需求要点</h3>
+          <p>填写产品结构、材料、外观等级、年用量与期望交期，平台据此判断模具类型与工艺路线。</p>
+        </div>
+        <div class="step reveal">
+          <h3>获取匹配名单</h3>
+          <p>系统按能力标签筛选模具供应商，并附上设备清单与过往同类项目，便于快速建立初选池。</p>
+        </div>
+        <div class="step reveal">
+          <h3>同口径比价</h3>
+          <p>统一报价拆分维度后横向比较，钢材、模架、加工与调试费用各占多少一目了然。</p>
+        </div>
+        <div class="step reveal">
+          <h3>试模与量产导入</h3>
+          <p>按 T0 至 T3 节点确认首件与工艺参数，形成可追溯的模具交付档案，衔接稳定量产。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-pill">Insights</span>
+        <h2>模具工艺解析与选型笔记</h2>
+        <p>来自优模网编辑团队与入驻工程师的实践总结，覆盖注塑、冲压与压铸三类常见模具的选型判断。</p>
+      </div>
+      <div class="art-list">
+        <article class="card art-card reveal">
+          <span class="tagline">注塑模具</span>
+          <h3>模穴数怎么定：产量、精度与投资的三方平衡</h3>
+          <p>模穴数并非越多越经济。小批量试产阶段采用一模一腔更能控制调试成本，而年用量稳定上升后再考虑增加模穴。</p>
+          <button class="art-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="art-body">判断模穴数时，应先估算有效注塑周期与年产出缺口，再评估流道的平衡难度。多腔模具对型腔加工一致性的要求显著提高，加工与试模成本随之上升；而单腔模具在换色与改模上的灵活度更高。对于外观件，还要考虑浇口位置是否影响外观面，必要时可采用热流道以简化后期处理。</div>
+        </article>
+        <article class="card art-card reveal">
+          <span class="tagline">冲压模具</span>
+          <h3>级进模与单工序模的选择逻辑</h3>
+          <p>产品批量、材料厚度与尺寸公差共同决定模具结构。级进模效率高，但对送料精度与模具维护的要求也更严苛。</p>
+          <button class="art-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="art-body">当零件尺寸较小、批量较大且公差要求稳定时，级进模在连续冲压中能有效减少人工搬运；若产品处于设计验证阶段，单工序模改模成本更低。选择时还要评估带料宽度、步距精度与废料排出方式，避免因送料偏差造成模具刃口异常磨损。</div>
+        </article>
+        <article class="card art-card reveal">
+          <span class="tagline">压铸模具</span>
+          <h3>压铸模具热平衡与冷却水路布置要点</h3>
+          <p>压铸件的缩孔与变形，很多源于冷却不均。合理的点冷与随形水路布置，是稳定成型的关键。</p>
+          <button class="art-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="art-body">厚壁区域散热慢，容易形成热节，应在设计阶段通过热节分析确定点冷位置与深度。冷却水路应尽量贴近型腔表面但保持安全壁厚，同时避免与顶针、浇口套发生干涉。试模时记录各区域模温与脱模状态，可作为后续调整喷雾与冷却时间的依据。</div>
+        </article>
+        <article class="card art-card reveal">
+          <span class="tagline">通用专题</span>
+          <h3>模具钢材选择：P20、718 与 S136 的适用场景</h3>
+          <p>不同金属材料对应不同的硬度、抛光性与耐蚀性，选材直接影响模具寿命与制品外观质量。</p>
+          <button class="art-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="art-body">P20 类预硬钢加工性好，适合中等批量注塑模具；718 在硬度与加工性之间较为均衡，常用于结构件；S136 属于耐蚀镜面钢，适合透明件或腐蚀性材料成型。选材时应结合塑料种类、生产批量与抛光要求综合判断，而不是单纯追求硬度。</div>
+        </article>
+        <article class="card art-card reveal">
+          <span class="tagline">成本管理</span>
+          <h3>模具报价单里容易被忽略的五项成本</h3>
+          <p>除了看得见的加工费，试模次数、标准件品牌、检测工时与改模责任划分都会影响最终成本。</p>
+          <button class="art-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="art-body">一份完整的模具报价应覆盖设计方案费用、钢材与模架成本、标准件选型、精加工与装配工时，以及试模与修正的约定次数。优模网建议在合同中明确试模超出约定次数后的费用分摊方式，并约定模具所有权与图纸资料的交付清单。</div>
+        </article>
+        <article class="card art-card reveal">
+          <span class="tagline">质量管理</span>
+          <h3>首件检验（FAI）在模具交付中的作用</h3>
+          <p>首件检验不是走流程，而是把设计尺寸与成型结果的差异量化，为后续量产参数提供依据。</p>
+          <button class="art-more" type="button" aria-expanded="false">展开阅读</button>
+          <div class="art-body">首件检验应覆盖关键尺寸、外观缺陷与装配可行性三项内容，并保留测量记录与样品。对于需要装配的组合件，建议在一次试模中同步验证配合关系，及早暴露累积公差问题，减少后期反复修模带来的交期损失。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="band reveal">
+        <div>
+          <span class="eyebrow" style="color:#ffd7a6;">About 优模网</span>
+          <h2>我们把模具行业的碎片信息，整理成可用的判断依据</h2>
+          <p>优模网定位为模具资源对接平台，服务于产品工程师、采购负责人与制造企业。平台不替代工厂谈判，而是把选型要点、报价口径与核验维度前置，让沟通更聚焦。</p>
+          <p>截至 2026 年 11 月，优模网已收录覆盖长三角、珠三角与环渤海区域的模具供应商资料，内容由编辑团队按月更新，并持续补充多语言术语对照与行业标准索引。</p>
+        </div>
+        <div class="band-stats">
+          <div><strong>3200+</strong><span>入驻模具企业</span></div>
+          <div><strong>18</strong><span>覆盖制造城市</span></div>
+          <div><strong>760+</strong><span>工艺解析文章</span></div>
+          <div><strong>96%</strong><span>询价响应率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-pill">FAQ</span>
+        <h2>关于优模网与模具采购的常见问题</h2>
+        <p>以下问题来自平台用户的真实咨询整理，供初次接触模具外协的团队参考。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">优模网如何筛选入驻的模具供应商？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">平台会核对营业执照、主要加工设备清单与已公开的项目案例，并对企业主营模具类型、可加工的吨位区间与检测手段进行标注。信息更新由企业自行提交，平台按季度复核。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">只有产品概念、没有完整图纸能找到模具供应商吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。优模网的选型服务可以协助梳理产品结构要点与成型方式，生成初步工艺建议后再匹配具备相应设计能力的模具供应商，由对方完成结构设计与模具开发。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同一副模具，不同供应商的报价差异为什么较大？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">差异通常来自钢材牌号、模架品牌、标准件选型、加工精度与试模次数的不同。优模网建议先统一报价拆分维度，再逐项比较，避免只比较总价而忽略交付质量与后续维护成本。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">注塑模具和冲压模具可以找同一家工厂做吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">部分综合型模具企业同时具备两类能力，但设备与工艺经验差异较大。建议按模具类型分别匹配，并通过优模网的供应商筛选功能查看企业的能力标签与主营业务范围。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">模具的交期一般由哪些因素决定？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">主要取决于模具结构的复杂程度、钢料采购周期、加工排产与试模修正次数。结构简单、标准件常规的模具交期相对可控；带有双色、抽芯或多腔等高要求结构的模具，需要预留更多调试时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">使用优模网的服务需要付费吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">浏览供应商资料与工艺解析内容免费；需求匹配、报价比对与验厂要点辅导属于增值服务，具体方案可在地域与项目规模确认后沟通。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <span class="tag-pill">Next Step</span>
+          <h2>把你的模具需求交给优模网</h2>
+          <p>填写产品类型、目标产量与期望交期，平台将在工作日内反馈一批能力匹配的模具供应商名单与选型建议。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn" type="button" id="copyBtn">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>优模网</h4>
+        <p>专注模具行业的资源对接平台，帮助采购与工程师找到更合适的模具供应商，提升选型与试模效率。</p>
+      </div>
+      <div>
+        <h4>平台栏目</h4>
+        <ul>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#suppliers">模具供应商库</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#insights">工艺解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>模具类型</h4>
+        <ul>
+          <li><a href="#suppliers">注塑模具</a></li>
+          <li><a href="#suppliers">冲压模具</a></li>
+          <li><a href="#suppliers">压铸模具</a></li>
+          <li><a href="#suppliers">精密模具</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于优模网</a></li>
+          <li><a href="#contact">需求提交</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 优模网 · 模具供应商对接与工艺资源平台</span>
+      <span>内容更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 供应商筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chipRow = document.getElementById('chipRow');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#supGrid .sup-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var typeOk = (currentType === 'all') || (type === currentType);
+      var qOk = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chipRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipRow.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    currentType = btn.getAttribute('data-type');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已为这家模具供应商点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏的模具供应商' : '已取消收藏');
+    });
+  });
+
+  /* 文章展开 */
+  document.querySelectorAll('.art-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var body = btn.parentElement.querySelector('.art-body');
+      var open = body.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起内容' : '展开阅读';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('优模网页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('浏览器暂不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title:'优模网 · 模具供应商对接平台', url:url }).catch(function(){});
+    } else {
+      showToast('可复制链接后发送给同事：' + url.slice(0, 42) + '…');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 滚动显现 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold:0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, { passive:true });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>

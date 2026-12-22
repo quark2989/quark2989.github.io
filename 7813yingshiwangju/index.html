@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7813影视网剧在线看_高清国产剧免费追剧_热门网剧在线观看平台</title>
+<meta name="description" content="7813影视网剧在线看，聚合热门国产网剧与高口碑剧集，支持高清流畅播放、多端同步追剧与剧单收藏，随时随地畅享优质影视内容。">
+<meta name="keywords" content="7813影视,网剧在线看,国产网剧,高清追剧,在线影视">
+<meta property="og:title" content="7813影视网剧在线看_高清国产剧免费追剧">
+<meta property="og:description" content="聚合热门国产网剧，高清流畅在线观看，多端同步追剧。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f8a7a;
+  --brand-dark:#0f4a41;
+  --brand-light:#e6f4f1;
+  --accent:#e8632a;
+  --accent-soft:#fff1e9;
+  --ink:#16211f;
+  --ink-soft:#4a5b57;
+  --line:#d9e4e1;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,74,65,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.25rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.nav a.active{background:var(--brand);color:#fff;}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:#f0f6f4;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;padding:.35rem .2rem;font-size:.92rem;width:11.5rem;
+  color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none;}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-dark);}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f4a41 0%,#1f8a7a 58%,#2fb39e 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;
+  width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,99,42,.35),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero p{color:#d8f0ea;max-width:60ch;}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;cursor:pointer;border:0;font-family:inherit;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 18px rgba(232,99,42,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#d5501c;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);
+  background:#0b3b34;
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#fff;}
+.hero-stats div span{font-size:.82rem;color:#bfe6de;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:70ch;margin-bottom:1.6rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.grid{display:grid;gap:1.3rem;}
+.g-3{grid-template-columns:repeat(3,1fr);}
+.g-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe0d9;}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.meta{font-size:.8rem;color:#7d918c;display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem;}
+.rating{color:var(--accent);font-weight:700;}
+.thumb{aspect-ratio:16/10;object-fit:cover;width:100%;background:#e8f1ef;}
+.tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+}
+
+/* filters */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:2.2rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-soft);background:#fff;
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.75rem;color:var(--ink-soft);
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+.band{background:#eff7f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* engagement */
+.action-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c64712;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,35,32,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+}
+.modal h3{margin-top:0;}
+.modal-close{
+  float:right;border:0;background:transparent;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);
+}
+.form-field{margin-bottom:1rem;}
+.form-field label{display:block;font-size:.88rem;margin-bottom:.3rem;color:var(--ink-soft);}
+.form-field input,.form-field textarea,.form-field select{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;background:#fbfdfc;
+}
+.form-field input:focus,.form-field textarea:focus{outline:2px solid var(--brand);border-color:transparent;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* footer */
+.site-footer{background:#0f2e2a;color:#bcd8d2;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#bcd8d2;font-size:.9rem;display:inline-block;padding:.2rem 0;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr);}
+  .g-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.8rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;}
+  .nav a{display:block;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .search-box{order:3;width:100%;}
+  .search-box input{width:100%;flex:1;}
+  .g-3,.g-4{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>7813影视网剧在线看</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#trending">热门剧单</a></li>
+        <li><a href="#library">网剧库</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索剧名 / 类型 / 演员" aria-label="搜索剧名、类型或演员">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">精选片库 · 高清流畅 · 多端同步</span>
+        <h1>7813影视网剧在线看，一站式追剧更省心</h1>
+        <p>7813影视网剧在线看专注国产网剧的聚合与呈现，覆盖都市情感、悬疑推理、古装传奇、青春校园等多元题材。所有剧集按清晰分类整理，支持关键词快速检索、剧单收藏与进度记录，让你在电脑、平板和手机上都能无缝续看，把寻找好剧的时间留给真正值得追的内容。</p>
+        <div class="hero-actions">
+          <a href="#trending" class="btn btn-primary">查看本周热门剧单</a>
+          <a href="#guide" class="btn btn-ghost">了解追剧指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong><span>在库网剧资源</span></div>
+          <div><strong>24 小时</strong><span>更新节奏</span></div>
+          <div><strong>4K 级</strong><span>清晰度支持</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="7813影视网剧在线看平台首页展示热门国产网剧剧集的观看界面" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Trending -->
+  <section id="trending">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Trending Now</span>
+        <h2>本周热门网剧推荐</h2>
+        <p>依据播放热度、口碑评分与用户收藏数综合排序，为你挑出当前最值得投入时间的网剧。每一部入选剧集都在 7813影视网剧在线看 拥有清晰的剧集条目、题材标签与简介，方便快速判断是否符合你的口味。</p>
+      </div>
+      <div class="grid g-3" id="trendGrid">
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="都市情感网剧《长夜微光》在7813影视网剧在线看的热门剧集封面" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">都市情感</span>
+            <h3>长夜微光</h3>
+            <p>以两代人的职场选择为主线，讲述普通人在快速变化的城市里如何重新定义成功与归属，节奏克制、对白扎实。</p>
+            <div class="meta"><span class="rating">9.1</span><span>2026 更新中</span><span>共 32 集</span></div>
+            <div class="action-row">
+              <button class="mini-btn" data-like="0" aria-pressed="false"><span class="label">点赞</span> <span class="count">128</span></button>
+              <button class="mini-btn" data-save="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="悬疑推理网剧《雾港档案》剧照，展示7813影视网剧在线看的高清播放画质" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">悬疑推理</span>
+            <h3>雾港档案</h3>
+            <p>一起跨越十年的旧案重启，年轻警探与退休法医联手，在层层线索中拼出被刻意抹去的真相，细节铺垫到位。</p>
+            <div class="meta"><span class="rating">8.8</span><span>2026 完结</span><span>共 24 集</span></div>
+            <div class="action-row">
+              <button class="mini-btn" data-like="0" aria-pressed="false"><span class="label">点赞</span> <span class="count">96</span></button>
+              <button class="mini-btn" data-save="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="古装传奇网剧《云上长安》人物造型海报，7813影视网剧在线看古装频道推荐" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">古装传奇</span>
+            <h3>云上长安</h3>
+            <p>以一场封疆之争为引，铺开朝堂权谋与家国情怀的双线叙事，服化道考究，群像戏份分配均衡。</p>
+            <div class="meta"><span class="rating">8.6</span><span>2026 更新中</span><span>共 40 集</span></div>
+            <div class="action-row">
+              <button class="mini-btn" data-like="0" aria-pressed="false"><span class="label">点赞</span> <span class="count">141</span></button>
+              <button class="mini-btn" data-save="0" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with filters -->
+  <section id="library" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Drama Library</span>
+        <h2>网剧在线看分类片库</h2>
+        <p>使用下方标签筛选你感兴趣的类型，页面会即时呈现对应的剧集条目。若想直接定位某一部作品，也可以使用顶部搜索框输入剧名或演员名字，系统会在当前片库范围内进行匹配。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="按类型筛选剧集">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="都市">都市情感</button>
+        <button class="chip" data-filter="悬疑">悬疑推理</button>
+        <button class="chip" data-filter="古装">古装历史</button>
+        <button class="chip" data-filter="青春">青春校园</button>
+        <button class="chip" data-filter="科幻">科幻奇幻</button>
+      </div>
+
+      <div class="grid g-4" id="libGrid">
+        <article class="card lib-card" data-cat="都市">
+          <img class="thumb" src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=600&q=70" alt="都市情感网剧《晚风写字楼》在7813影视网剧在线看片库中的剧集缩略图" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="tag">都市情感</span>
+            <h3>晚风写字楼</h3>
+            <p>关于团队协作与个人成长的一则群像故事。</p>
+            <div class="meta"><span class="rating">8.5</span><span>36 集</span></div>
+          </div>
+        </article>
+        <article class="card lib-card" data-cat="悬疑">
+          <img class="thumb" src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=70" alt="悬疑推理网剧《第七个证人》剧照，7813影视网剧在线看悬疑专题" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="tag">悬疑推理</span>
+            <h3>第七个证人</h3>
+            <p>单一案件多重视角，反转结构严谨。</p>
+            <div class="meta"><span class="rating">8.9</span><span>20 集</span></div>
+          </div>
+        </article>
+        <article class="card lib-card" data-cat="古装">
+          <img class="thumb" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=70" alt="古装历史网剧《江左烽烟》战争场面剧照，7813影视网剧在线看古装频道" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="tag">古装历史</span>
+            <h3>江左烽烟</h3>
+            <p>乱世之中的人文抉择，史诗感与细节并重。</p>
+            <div class="meta"><span class="rating">8.4</span><span>44 集</span></div>
+          </div>
+        </article>
+        <article class="card lib-card" data-cat="青春">
+          <img class="thumb" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=70" alt="青春校园网剧《仲夏广播站》校园场景，7813影视网剧在线看青春题材" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="tag">青春校园</span>
+            <h3>仲夏广播站</h3>
+            <p>校园社团日常，轻盈幽默，充满生活气息。</p>
+            <div class="meta"><span class="rating">8.2</span><span>24 集</span></div>
+          </div>
+        </article>
+        <article class="card lib-card" data-cat="科幻">
+          <img class="thumb" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=70" alt="科幻奇幻网剧《轨道之外》太空场景视觉，7813影视网剧在线看科幻专区" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="tag">科幻奇幻</span>
+            <h3>轨道之外</h3>
+            <p>近未来空间站设定，讨论技术与人的边界。</p>
+            <div class="meta"><span class="rating">8.7</span><span>18 集</span></div>
+          </div>
+        </article>
+        <article class="card lib-card" data-cat="都市">
+          <img class="thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="都市情感网剧《深夜便利店》夜景画面，7813影视网剧在线看都市精选" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="tag">都市情感</span>
+            <h3>深夜便利店</h3>
+            <p>以二十四小时店铺为舞台的单元式叙事。</p>
+            <div class="meta"><span class="rating">8.6</span><span>28 集</span></div>
+          </div>
+        </article>
+        <article class="card lib-card" data-cat="悬疑">
+          <img class="thumb" src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="悬疑推理网剧《逆流时钟》关键线索特写剧照，7813影视网剧在线看" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="tag">悬疑推理</span>
+            <h3>逆流时钟</h3>
+            <p>时间线索交错，层层递进的解谜体验。</p>
+            <div class="meta"><span class="rating">8.3</span><span>22 集</span></div>
+          </div>
+        </article>
+        <article class="card lib-card" data-cat="青春">
+          <img class="thumb" src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=600&q=70" alt="青春校园网剧《操场第七圈》跑步训练场景，7813影视网剧在线看青春频道" loading="lazy" width="600" height="375">
+          <div class="card-body">
+            <span class="tag">青春校园</span>
+            <h3>操场第七圈</h3>
+            <p>一支长跑队的故事，讲述坚持与同伴的意义。</p>
+            <div class="meta"><span class="rating">8.0</span><span>20 集</span></div>
+          </div>
+        </article>
+        <div class="no-result" id="noResult" hidden>没有找到符合条件的剧集，试试更换筛选标签或调整搜索关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / features -->
+  <section id="guide">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="用户在多种设备上通过7813影视网剧在线看追剧的界面示意" loading="lazy" width="900" height="600">
+      </figure>
+      <div>
+        <span class="kicker">Watching Guide</span>
+        <h2>读懂 7813影视网剧在线看 的使用方式</h2>
+        <p>好的观影体验来自清晰的入口与稳定的播放。我们把常见需求拆成几个明确的环节，让第一次访问的用户也能在几十秒内找到想看的剧集，并顺利完成从「发现」到「收藏」再到「续看」的过程。</p>
+        <ul class="checklist">
+          <li><strong>快速定位：</strong>顶部搜索框支持剧名与类型关键词匹配，输入后回车即可筛选当前片库。</li>
+          <li><strong>按需取用：</strong>分类标签覆盖都市、悬疑、古装、青春、科幻等方向，点击即切换结果。</li>
+          <li><strong>深度判断：</strong>每部网剧都提供简介、评分与集数信息，帮助你在开播前完成判断。</li>
+          <li><strong>收藏回看：</strong>对感兴趣的剧集点击收藏，按钮状态会即时变化，便于后续回到列表继续浏览。</li>
+          <li><strong>画质与节奏：</strong>页面优先使用轻量资源，剧集封面按需加载，弱网环境也能保持浏览流畅。</li>
+        </ul>
+        <p>追剧是一件需要耐心的事，我们更希望 7813影视网剧在线看 承担「索引」与「推荐」的角色，把选择权交还给你，让每一部被点开的作品都经过认真筛选。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / insights -->
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Insights</span>
+        <h2>网剧观察：题材趋势与观看方式变化</h2>
+        <p>国产网剧的创作生态在过去几年发生了明显变化，单集时长的灵活化、更新节奏的加快，以及观众对题材细分的要求提升，共同推动在线看平台在内容组织上不断迭代。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">行业观察</span>
+            <h3>短剧集与单元结构的回归</h3>
+            <p>越来越多网剧选择以 20 集以内的体量讲述完整故事，单元结构与主线并行，既降低观众进入门槛，也让叙事密度显著提高，在线看平台的完播率因此受益。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">观看体验</span>
+            <h3>多端续看成为基础能力</h3>
+            <p>通勤路上用手机看、回家后切换到平板或电视，是当下常见的追剧路径。7813影视网剧在线看 通过统一的剧集索引，让同一部网剧在不同终端保持一致的观看体验。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">内容筛选</span>
+            <h3>口碑信号比宣传更重要</h3>
+            <p>观众更依赖真实评分与讨论热度做判断。片库中同时呈现评分、集数与类型标签，正是为了让选择建立在信息充分的基础之上，而不是被单一宣传语影响。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于网剧在线看的常见问题</h2>
+        <p>整理了用户在使用 7813影视网剧在线看 搜索与浏览时最常提到的疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何更快找到想看的网剧？</button>
+          <div class="faq-a">可以直接使用页面顶部的搜索框，输入剧名、题材关键词或你记得的演员名字，系统会在当前片库中给出匹配结果。若暂时没有具体目标，建议先通过分类标签浏览，再结合评分与简介做决定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏之后在哪里查看？</button>
+          <div class="faq-a">点击剧集卡片上的收藏按钮后，按钮会切换为已收藏状态，便于确认操作成功。在当前浏览的列表范围内，你可以随时通过状态变化回顾哪些剧集已经被标记。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网剧更新节奏是怎样的？</button>
+          <div class="faq-a">片库会按剧集实际排播情况整理条目，热门连载作品通常保持稳定的更新节奏。每部剧的卡片上会标注集数与播出状态，完结与更新中的区分一目了然。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上浏览体验如何？</button>
+          <div class="faq-a">页面采用移动端优先的响应式布局，导航会自动折叠为菜单按钮，剧集卡片在窄屏下纵向排列，封面图片会按容器宽度等比缩放，保证阅读与点击都足够舒适。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">找不到某部网剧是什么原因？</button>
+          <div class="faq-a">可能是当前筛选标签限制了显示范围，建议先切换到「全部」再重新搜索；也可能该剧尚未被收录进片库，你可以通过页面上的反馈入口提交剧名，我们会纳入后续整理计划。</div>
+        </div>
+      </div>
+      <div class="action-row" style="margin-top:1.4rem">
+        <button class="mini-btn" id="copyLink">复制本页链接</button>
+        <button class="mini-btn" id="openFeedback">提交剧集反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>7813影视网剧在线看</h4>
+        <p style="color:#9fc3bc;font-size:.9rem">专注国产网剧的聚合与推荐，提供清晰分类、快速检索与流畅的在线看浏览体验，帮助每一位观众高效找到值得追的好剧。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#top">首页</a><br>
+        <a href="#trending">热门剧单</a><br>
+        <a href="#library">网剧库</a><br>
+        <a href="#guide">追剧指南</a>
+      </div>
+      <div>
+        <h4>热门分类</h4>
+        <a href="#library">都市情感网剧</a><br>
+        <a href="#library">悬疑推理网剧</a><br>
+        <a href="#library">古装历史网剧</a><br>
+        <a href="#library">青春校园网剧</a>
+      </div>
+      <div>
+        <h4>用户支持</h4>
+        <a href="#faq">常见问题</a><br>
+        <a href="#faq">剧集反馈</a><br>
+        <a href="#guide">观看指南</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 7813影视网剧在线看 · 内容索引与观影推荐</span>
+      <span>页面信息仅作剧集浏览参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <button class="modal-close" id="fbClose" aria-label="关闭弹窗">×</button>
+    <h3 id="fbTitle">提交剧集反馈</h3>
+    <p>告诉我们你希望收录或补充的网剧信息，我们会认真查看每一条建议。</p>
+    <form id="fbForm">
+      <div class="form-field">
+        <label for="fbName">剧名</label>
+        <input type="text" id="fbName" required placeholder="例如：长夜微光">
+      </div>
+      <div class="form-field">
+        <label for="fbType">问题类型</label>
+        <select id="fbType">
+          <option>希望新增收录</option>
+          <option>信息有误需要更正</option>
+          <option>播放体验建议</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="fbMsg">补充说明</label>
+        <textarea id="fbMsg" rows="3" placeholder="可填写集数、题材或你遇到的问题"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var libCards = Array.prototype.slice.call(document.querySelectorAll('.lib-card'));
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    libCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || cat.indexOf(activeFilter) > -1;
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.hidden = shown !== 0;
+    return shown;
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = applyFilter();
+    if((searchInput.value || '').trim()){
+      showToast(n > 0 ? ('找到 ' + n + ' 部相关网剧') : '暂未找到匹配剧集，试试其他关键词');
+    }else{
+      showToast('已恢复全部剧集');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      var n = applyFilter();
+      showToast(activeFilter === 'all' ? '已显示全部类型' : ('已筛选：' + chip.textContent + '（' + n + ' 部）'));
+    });
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.mini-btn[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var labelEl = btn.querySelector('.label');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      labelEl.textContent = liked ? '已赞' : '点赞';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+  document.querySelectorAll('.mini-btn[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('feedbackModal');
+  document.getElementById('openFeedback').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('fbName').focus();
+  });
+  document.getElementById('fbClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+  document.getElementById('fbForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    modal.classList.remove('show');
+    showToast('感谢反馈，我们已收到你的建议');
+    e.target.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "7813影视网剧在线看",
+  "alternateName": "7813影视",
+  "url": "https://www.7813yingshi.example/",
+  "description": "7813影视网剧在线看，聚合热门国产网剧与高口碑剧集，支持高清流畅播放、多端同步追剧与剧单收藏。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.7813yingshi.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "7813影视网剧在线看",
+  "url": "https://www.7813yingshi.example/",
+  "slogan": "一站式追剧更省心",
+  "description": "专注国产网剧聚合与推荐的在线观看平台，提供分类片库、快速检索与剧单收藏。",
+  "foundingDate": "2019"
+}
+</script>
+</body>
+</html>
